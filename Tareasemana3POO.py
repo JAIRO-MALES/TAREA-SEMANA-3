@@ -1,10 +1,10 @@
 class Clima:
     def __init__(self):
-        self._temperaturas = [] # atributo encapsulado
+        self._temperaturas = [] # encapsulamiento
 
     def ingresar_temperaturas(self):
      for dia in range(1, 8):
-        temp = float(input(f"Ingrese la temperatura del día {dia}: "))
+        temp = float(input(f"Ingrese la temperatura {dia}: "))
         self._temperaturas.append(temp)
 
 
@@ -13,7 +13,7 @@ class Clima:
 class ClimaSemanal(Clima):
     def mostrar_promedio(self):
      promedio = self.promedio_semanal()
-     print(f"El promedio semanal de temperatura es: {promedio:.2f} °C")
+     print(f"El promedio de temperatura semanal es: {promedio:.2f} °C")
 
 clima = ClimaSemanal()
 clima.ingresar_temperaturas()
